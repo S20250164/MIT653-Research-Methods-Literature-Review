@@ -48,5 +48,6 @@ The study contributes to smart healthcare research by proposing a Transformer-ba
 It introduces the TL-SAM model and IWHOLFA optimisation technique to improve healthcare data analysis and prediction performance.
 
 The study also demonstrates the potential of combining AI, connected medical devices and cloud technologies to support remote patient monitoring and early disease detection. Its findings provide a basis for further research into intelligent and scalable healthcare monitoring systems.
-11. Reference (APA 7)
+
+Reference (APA 7)
 Damera, V. K., Cheripelli, R., Putta, N., Sirisha, G., & Kalavala, D. (2025). Enhancing remote patient monitoring with AI-driven IoMT and cloud computing technologies. Scientific Reports, 15, Article 24088. https://doi.org/10.1038/s41598-025-09727-z
