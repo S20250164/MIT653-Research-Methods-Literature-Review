@@ -1,21 +1,22 @@
-1. Title
+Title
 Design and Optimisation of an IoT-Based Artificial Intelligence Framework for Real-Time Health Monitoring and Telemedicine Diagnostics in Smart Healthcare Systems.
-2. Authors
+
+Authors
 N. Naik, N. Kassetty, S. Chippagiri, P. Randhawa, B. M. Z. Hameed, and V. Patil.
-3. Year of publication
-4. Journal
-Discover Internet of Things, 6, Article 37.
-5. Research question
-How can an AI-based IoT framework improve real-time patient health monitoring, diagnostic reliability, data privacy and telemedicine services in smart healthcare systems?
 
-Note: This question is formulated from the study's objectives and is not presented as a verbatim research question from the authors.
-6. Purpose or objective
-The main objective of this study is to design and optimise an AI-based IoT framework for real-time health monitoring and telemedicine diagnosis.
+Year of publication
 
-The researchers aim to combine Artificial Intelligence, IoT devices and cloud-based technologies to support continuous patient monitoring and improve the accuracy of healthcare diagnosis.
+Research question
+What are the benefits of an AI-based IoT system in smart healthcare systems for monitoring patient health in real time, increasing diagnostic accuracy, and ensuring data security and telemedicine?
 
-Another objective is to address challenges related to patient data privacy, system reliability and communication between healthcare devices. The study also investigates how AI models can analyse patient health information and support healthcare professionals in making informed decisions.
-7. Research methodology
+Oobjective
+The primary goal of this research is the design and optimization of AI-based IoT system for health monitoring and real-time telemedicine diagnosis.
+
+The researchers want to bring Artificial Intelligence, IoT devices, and cloud technologies together so that patients can be monitored continuously and healthcare diagnosis will be more accurate.
+
+The other goal is to handle issues involving patient information security, system reliability and communication among medical gadgets. The researchers also explore the potential of using AI models to analyse patient health data and assist healthcare providers in decision-making.
+
+Research methodology
 The researchers followed a framework development and experimental evaluation approach.
 - They proposed an AIoT framework called AIoT-HealthSense.
 - The framework uses a hybrid CNN-GRU (Convolutional Neural Network and Gated Recurrent Unit) model to analyse health-related data.
