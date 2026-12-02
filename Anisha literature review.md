@@ -2,7 +2,7 @@ Research Paper 01
 
 Title : Artificial Intelligence of Things for Smarter Healthcare: A Survey of Advancements, Challenges, and Opportunities
 
-Research Question : 1.	What are some ways through which the technologies of Artificial Intelligence and the Internet of Things can be combined to improve healthcare systems?
+Research Question :	What are some ways through which the technologies of Artificial Intelligence and the Internet of Things can be combined to improve healthcare systems?
 
 Purpose of the study : In order to explore the combination of AI and IoT in healthcare and to illustrate their benefits in offering smart healthcare services. The paper will discuss AIoT technology and architecture, applications in healthcare, challenges in implementation and future prospects.
 
