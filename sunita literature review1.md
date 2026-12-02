@@ -28,4 +28,4 @@ Study Contribution
 The study provides insights for researchers and developers in the design of health-care devices incorporating AI. It also explores potential areas of improvement for safer and more efficient smart health-care solutions.
 
 Reference (APA 7th Edition)
-Guo, B., Ma, Y., Yang, J., & Wang, Z. (2021). Smart healthcare system based on cloud-internet of things and deep learning. Journal of Healthcare Engineering, 2021, Article 4109102. https://doi.org/10.1155/2021/4109102
+Aversano, L., Iammarino, M., Mancino, I., & Montano, D. (2024). A systematic review on artificial intelligence approaches for smart health devices. PeerJ Computer Science, 10, e2232. https://doi.org/10.7717/peerj-cs.2232
