@@ -9,7 +9,7 @@ Year of publication
 Research question
 What are the benefits of an AI-based IoT system in smart healthcare systems for monitoring patient health in real time, increasing diagnostic accuracy, and ensuring data security and telemedicine?
 
-Oobjective
+Objective
 The primary goal of this research is the design and optimization of AI-based IoT system for health monitoring and real-time telemedicine diagnosis.
 
 The researchers want to bring Artificial Intelligence, IoT devices, and cloud technologies together so that patients can be monitored continuously and healthcare diagnosis will be more accurate.
