@@ -679,9 +679,322 @@ This structure ensures a logical and systematic
 investigation of AI and IoT in smart healthcare systems.
 
 ## Task 5: Literature Review Report
-### Introduction
-### Purpose and Aims
-### Literature Review Process
-### Concept Matrix
-### Literature Map
-### References
+
+### 5.1 Introduction and Background
+
+The rapid development of Artificial Intelligence (AI)
+and the Internet of Things (IoT) is transforming
+conventional healthcare systems. Traditional healthcare
+methods generally require patients to visit hospitals
+or clinics for medical examinations, diagnostic tests
+and treatment. Although these methods are effective,
+they can sometimes result in delays, particularly
+when continuous patient monitoring is required.
+
+The Internet of Things refers to interconnected
+devices that collect and exchange information through
+the internet. In healthcare, IoT devices include
+wearable sensors, heart rate monitors, blood pressure
+monitors and other intelligent medical equipment.
+
+Artificial Intelligence enables healthcare systems
+to analyse large amounts of patient information,
+identify unusual patterns and support clinical
+decision-making.
+
+The integration of AI and IoT can support remote
+patient monitoring, personalised healthcare and
+earlier identification of health abnormalities.
+However, challenges related to patient privacy,
+cybersecurity, data quality and algorithm reliability
+must also be considered.
+
+This literature review investigates the potential
+of AI-enabled smart healthcare systems to improve
+disease diagnosis accuracy and reduce diagnosis time
+compared with conventional healthcare methods.
+
+
+### 5.2 Purpose and Aims of the Literature Review
+
+The purpose of this literature review is to investigate
+how Artificial Intelligence and IoT technologies can
+be integrated into smart healthcare systems to support
+patient monitoring, disease detection and clinical
+decision-making.
+
+#### Research Question
+
+How does AI in a smart healthcare system decrease
+diagnosis time and improve the accuracy of disease
+diagnosis when compared to the conventional methods
+in health care?
+
+#### Research Aims and Objectives
+
+- To investigate the integration of AI and IoT
+  technologies in smart healthcare systems.
+
+- To examine the application of machine learning
+  and deep learning in disease detection.
+
+- To evaluate the potential of AI in improving
+  disease diagnosis accuracy.
+
+- To investigate whether AI-enabled healthcare
+  systems can reduce diagnosis time.
+
+- To identify the benefits of real-time patient
+  monitoring and remote healthcare services.
+
+- To examine technical, security and ethical
+  challenges associated with smart healthcare.
+
+- To identify research gaps and opportunities
+  for future research.
+
+
+### 5.3 Literature Review Process
+
+A structured literature review approach was used
+to identify relevant academic research related to
+Artificial Intelligence, IoT and smart healthcare.
+
+#### Academic Databases
+
+The selected academic databases and search platforms
+include:
+
+- Google Scholar
+- IEEE Xplore
+- ScienceDirect
+- PubMed
+- SpringerLink
+
+#### Search Keywords
+
+The literature search focused on the following terms:
+
+- AI in smart healthcare
+- IoT in healthcare
+- Disease diagnosis accuracy
+- Diagnosis time reduction
+- Remote patient monitoring
+- Machine learning in healthcare
+- Deep learning in healthcare
+- Internet of Medical Things
+
+#### Inclusion and Exclusion Criteria
+
+Peer-reviewed research articles published between
+2021 and 2026 and directly related to the research
+topic were selected.
+
+Duplicate publications, non-academic sources and
+articles unrelated to the research question were
+excluded.
+
+#### Research Article Selection
+
+Ten relevant research articles were selected for
+the Week 4 literature review. These articles include
+systematic reviews, literature surveys, experimental
+studies and clinical validation research.
+
+#### Research Evaluation
+
+The selected articles were evaluated according to:
+
+- Research objectives
+- Research methodologies
+- Key findings
+- Strengths and limitations
+- Research gaps
+- Contributions to the research question
+
+A concept matrix and literature map were developed
+to compare the selected research articles, identify
+common themes and investigate relationships between
+existing research findings.
+
+The literature review also identifies unresolved
+issues and opportunities for future research in
+AI-enabled smart healthcare systems.
+
+
+### 5.4 Concept Matrix
+
+The concept matrix compares the ten selected research
+articles according to four major research themes.
+
+| Research Paper | AI-IoT Integration | Diagnostic Performance | Real-Time Monitoring | Security and Privacy |
+|---|:---:|:---:|:---:|:---:|
+| Aversano et al. (2024) [1] | ✓ | ✓ | ✓ | ✓ |
+| Guo et al. (2021) [2] | ✓ | ✓ | ✓ | — |
+| Alshamrani (2022) [3] | ✓ | — | ✓ | ✓ |
+| Naik et al. (2026) [4] | ✓ | ✓ | ✓ | ✓ |
+| Damera et al. (2025) [5] | ✓ | ✓ | ✓ | — |
+| Poh et al. (2023) [6] | — | ✓ | ✓ | — |
+| Baker and Xiang (2023) [7] | ✓ | — | — | ✓ |
+| Singar et al. (2026) [8] | ✓ | — | ✓ | — |
+| Otapo et al. (2025) [9] | ✓ | ✓ | — | ✓ |
+| Karar et al. (2022) [10] | ✓ | — | ✓ | — |
+
+**Legend:**
+
+- ✓ = Theme identified in the research paper.
+- — = Theme not identified as a primary focus.
+
+### Concept Matrix Analysis
+
+The concept matrix demonstrates that AI-IoT integration
+and continuous patient monitoring are common themes
+across the selected literature.
+
+Several studies investigate diagnostic performance
+through machine learning and deep learning techniques.
+Other studies focus on healthcare infrastructure,
+patient privacy and implementation challenges.
+
+The matrix also identifies the need for further
+clinical validation, standardised evaluation and
+research into actual clinical diagnosis time.
+
+
+### 5.5 Literature Map
+
+The literature map represents the relationships between
+the research topic, major research themes and selected
+academic articles.
+
+```mermaid
+graph TD
+
+A["AI and IoT in Smart Healthcare"]
+
+A --> B["AI and IoT Integration"]
+A --> C["Diagnostic Performance"]
+A --> D["Real-Time Monitoring"]
+A --> E["Security and Privacy"]
+
+B --> B1["Guo et al. (2021) [2]"]
+B --> B2["Alshamrani (2022) [3]"]
+B --> B3["Baker and Xiang (2023) [7]"]
+B --> B4["Karar et al. (2022) [10]"]
+
+C --> C1["Guo et al. (2021) [2]"]
+C --> C2["Naik et al. (2026) [4]"]
+C --> C3["Damera et al. (2025) [5]"]
+C --> C4["Poh et al. (2023) [6]"]
+C --> C5["Otapo et al. (2025) [9]"]
+
+D --> D1["Alshamrani (2022) [3]"]
+D --> D2["Naik et al. (2026) [4]"]
+D --> D3["Singar et al. (2026) [8]"]
+D --> D4["Karar et al. (2022) [10]"]
+
+E --> E1["Aversano et al. (2024) [1]"]
+E --> E2["Alshamrani (2022) [3]"]
+E --> E3["Naik et al. (2026) [4]"]
+E --> E4["Baker and Xiang (2023) [7]"]
+E --> E5["Otapo et al. (2025) [9]"]
+
+style A fill:#164e63,color:#ffffff
+style B fill:#2563eb,color:#ffffff
+style C fill:#0d9488,color:#ffffff
+style D fill:#7c3aed,color:#ffffff
+style E fill:#b45309,color:#ffffff
+```
+
+### Literature Map Analysis
+
+The literature map identifies four interconnected
+research themes: AI and IoT integration, diagnostic
+performance, real-time monitoring, and security
+and privacy.
+
+These themes demonstrate how connected medical
+devices and intelligent algorithms can support
+patient monitoring and clinical decision-making.
+
+The literature also highlights the importance of
+clinical validation, reliable AI models, patient
+privacy and secure healthcare infrastructure.
+
+Further research is required to determine whether
+improvements in computational performance lead to
+measurable reductions in clinical diagnosis time.
+
+
+
+### 5.6 References
+
+[1] L. Aversano, M. Iammarino, I. Mancino, and
+D. Montano, "A systematic review on artificial
+intelligence approaches for smart health devices,"
+PeerJ Computer Science, vol. 10, Art. no. e2232,
+2024. https://doi.org/10.7717/peerj-cs.2232
+
+[2] B. Guo, Y. Ma, J. Yang, and Z. Wang,
+"Smart healthcare system based on cloud-Internet
+of Things and deep learning," Journal of Healthcare
+Engineering, vol. 2021, Art. no. 4109102, 2021.
+https://doi.org/10.1155/2021/4109102
+
+[3] M. Alshamrani, "IoT and artificial intelligence
+implementations for remote healthcare monitoring
+systems: A survey," Journal of King Saud University -
+Computer and Information Sciences, vol. 34, no. 8,
+pp. 4687-4701, 2022.
+https://doi.org/10.1016/j.jksuci.2021.06.005
+
+[4] N. Naik, N. Kassetty, S. Chippagiri,
+P. Randhawa, B. M. Z. Hameed, and V. Patil,
+"Design and optimisation of an IoT-based artificial
+intelligence framework for real-time health monitoring
+and telemedicine diagnostics in smart healthcare
+systems," Discover Internet of Things, vol. 6,
+Art. no. 37, 2026.
+https://doi.org/10.1007/s43926-026-00306-w
+
+[5] V. K. Damera, R. Cheripelli, N. Putta,
+G. Sirisha, and D. Kalavala, "Enhancing remote
+patient monitoring with AI-driven IoMT and cloud
+computing technologies," Scientific Reports,
+vol. 15, Art. no. 24088, 2025.
+https://doi.org/10.1038/s41598-025-09727-z
+
+[6] M.-Z. Poh et al., "Validation of a deep learning
+algorithm for continuous, real-time detection of
+atrial fibrillation using a wrist-worn device in
+an ambulatory environment," Journal of the American
+Heart Association, vol. 12, no. 19,
+Art. no. e030543, 2023.
+https://doi.org/10.1161/JAHA.123.030543
+
+[7] S. Baker and W. Xiang, "Artificial intelligence
+of things for smarter healthcare: A survey of
+advancements, challenges, and opportunities,"
+IEEE Communications Surveys & Tutorials,
+vol. 25, no. 2, pp. 1261-1293, 2023.
+https://doi.org/10.1109/COMST.2023.3256323
+
+[8] S. Singar, R. S. Dhaka, and M. Sharma,
+"A review of machine learning and the Internet
+of Things for remote patient monitoring covering
+advances, challenges, and opportunities,"
+Discover Computing, vol. 29, Art. no. 768, 2026.
+https://doi.org/10.1007/s10791-026-10564-5
+
+[9] A. T. Otapo, A. Othmani, G. Khodandelou,
+and Z. Ming, "Prediction and detection of terminal
+diseases using Internet of Medical Things:
+A review," Computers in Biology and Medicine,
+vol. 188, Art. no. 109835, 2025.
+
+[10] M. E. Karar, H. I. Shehata, and O. Reyad,
+"A survey of IoT-based fall detection for aiding
+elderly care: Sensors, methods, challenges and
+future trends," Applied Sciences, vol. 12, no. 7,
+Art. no. 3276, 2022.
+https://doi.org/10.3390/app12073276
