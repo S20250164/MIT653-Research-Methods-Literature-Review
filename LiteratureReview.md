@@ -571,6 +571,113 @@ systems.
 
 ## Task 4: Literature Review Outline
 
+The literature review is organised into the following
+sections to provide a systematic analysis of Artificial
+Intelligence and IoT in smart healthcare systems.
+
+### Abstract
+- Overview of the research topic.
+- Research objectives and methodology.
+- Summary of major findings and conclusions.
+
+### 1. Introduction and Background
+- Background of conventional healthcare systems.
+- Introduction to Artificial Intelligence and IoT.
+- Importance of smart healthcare systems.
+- Research problem and significance.
+
+### 2. Purpose and Aims of the Literature Review
+- Main research question.
+- Research aims and objectives.
+- Scope of the literature review.
+
+### 3. Literature Review Process
+- Literature search keywords.
+- Academic databases and literature sources.
+- Inclusion and exclusion criteria.
+- Research article selection and evaluation.
+
+### 4. Literature Review Findings and Analysis
+
+#### 4.1 IoT in Smart Healthcare Systems
+- Connected medical devices and wearable sensors.
+- Continuous patient monitoring.
+- Cloud-based healthcare infrastructure.
+
+#### 4.2 Artificial Intelligence in Smart Healthcare
+- Machine learning and deep learning.
+- AI-enabled clinical decision support.
+
+#### 4.3 AI in Improving Disease Diagnosis Accuracy
+- AI-based disease detection.
+- Diagnostic performance and classification accuracy.
+
+#### 4.4 AI in Reducing Diagnosis Time
+- Real-time patient monitoring.
+- Automated healthcare data analysis.
+- Computational latency and clinical diagnosis time.
+
+#### 4.5 Integration of AI and IoT in Smart Healthcare
+- AIoT healthcare architecture.
+- Cloud and edge computing.
+- Intelligent healthcare monitoring.
+
+#### 4.6 Concept Matrix
+- Comparison of selected research articles.
+- Identification of common research themes.
+
+#### 4.7 Literature Map
+- Visual representation of research themes.
+- Relationships between selected research articles.
+
+#### 4.8 Critical Analysis: Strengths and Weaknesses
+- Evaluation of existing research findings.
+- Comparison of research methodologies.
+- Strengths and limitations of existing studies.
+
+#### 4.9 Emerging Trends, Patterns and Research Implications
+- Personalised healthcare.
+- Federated learning.
+- Explainable AI.
+- Remote patient monitoring.
+
+#### 4.10 Challenges, Limitations and Ethical Considerations
+- Patient privacy and cybersecurity.
+- Algorithmic bias.
+- Data quality and interoperability.
+- Ethical responsibilities and patient consent.
+
+#### 4.11 Research Gaps and Future Research
+- Limited clinical validation.
+- Small and unrepresentative datasets.
+- Standardised evaluation methods.
+- Recommendations for future research.
+
+### 5. Conclusion
+- Summary of major research findings.
+- Response to the research question.
+- Implications for future smart healthcare systems.
+
+### References
+- Selected academic research articles.
+- Supporting academic literature.
+- IEEE referencing style.
+
+### Justification of the Literature Review Structure
+
+The proposed structure begins with the research background
+and objectives before explaining the literature review
+methodology. It then examines the major research themes,
+compares existing findings and critically evaluates the
+strengths and limitations of previous studies.
+
+Finally, the literature review identifies research gaps
+and future research opportunities before presenting a
+conclusion that addresses the main research question.
+
+This structure ensures a logical and systematic
+investigation of AI and IoT in smart healthcare systems.
+
 ## Task 5: Literature Review Report
 ### Introduction
 ### Purpose and Aims
