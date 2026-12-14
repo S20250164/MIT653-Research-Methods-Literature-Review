@@ -1,170 +1,334 @@
+
 # Week 5 – Draft Literature Review
 
 ## Research Topic
 
-IoT and Smart Healthcare: How Artificial Intelligence Can Be Used in Smart Healthcare Systems
+IoT and Smart Healthcare: How Artificial Intelligence Can Be Used in Smart Healthcare Systems.
 
 ## Research Question
 
-How does AI in a smart healthcare system decrease diagnosis time and improve the accuracy of disease diagnosis when compared to the conventional methods in health care?
+How does AI in a smart healthcare system decrease diagnosis time and improve the accuracy of disease diagnosis when compared to conventional healthcare methods?
 
 ## Abstract
 
-This literature review examines how artificial intelligence (AI) and the Internet of Things (IoT) can support smart healthcare, with particular attention to diagnostic accuracy and diagnosis time. Nine core studies, including reviews, experimental frameworks and wearable clinical validation, are synthesised. The literature indicates that connected sensors and machine learning can support continuous monitoring, health classification and early identification of abnormalities. Cloud and edge computing can facilitate timely analysis, while privacy-preserving and explainable AI approaches address some implementation concerns. However, differences in prediction tasks, small datasets and limited clinical validation restrict comparisons with conventional healthcare. Faster computational processing should not be equated with shorter clinical diagnosis time. Interoperability, algorithmic fairness and real-world evaluation are identified as priorities for future research according to the review. In conclusion, AI-powered IoT systems provide potential clinical decision support, but their performance and safety need to be further evaluated.
+This literature review examines how Artificial Intelligence (AI) and the Internet of Things (IoT) can support smart healthcare systems, particularly in improving diagnostic accuracy and reducing diagnosis time. Nine core research papers, including systematic reviews, experimental studies and clinical validation studies, were analysed. The findings indicate that AI-enabled IoT systems support continuous patient monitoring, health classification, early disease detection and faster healthcare data processing. However, limited clinical validation, small datasets, data privacy and interoperability remain significant challenges. Further research is required to establish whether AI-enabled healthcare systems consistently outperform conventional diagnostic methods.
 
 ## 1. Introduction and Background
 
-With the arrival of the Internet of Things and Artificial Intelligence, healthcare as we know it is at the start of change. Today, healthcare systems typically involve patients going to a medical facility, such as a clinic or hospital, where they have their medical symptoms evaluated, tests performed and diagnoses made. Although this process works well, it could lead to potentially unnecessary time delays in patients' receiving the healthcare they require-particularly if the patient requires continuous monitoring, or if the healthcare system has limited resources available to manage the care of a large patient population.
+The integration of Artificial Intelligence and the Internet of Things has introduced new opportunities for improving healthcare services. Conventional healthcare systems often require patients to visit hospitals or clinics for medical examinations, diagnosis and treatment. These processes may involve delays, particularly when continuous monitoring is required or healthcare resources are limited.
 
-The Internet of Things (IoT) is a system of interconnected devices that exchange and share data through the internet. In healthcare, such devices can include blood glucose or blood pressure monitors, heart rate sensors, temperature sensors, and other smart healthcare equipment and wearable technology. All these devices collect patient information that can be relayed to a medical care system.
+IoT-enabled healthcare devices, including wearable sensors, blood pressure monitors and heart rate sensors, allow continuous collection of patient health information. AI technologies analyse these data to identify patterns, detect abnormalities and support healthcare professionals in clinical decision-making.
 
-With Artificial Intelligence, computers can analyse data at scale to spot patterns, enabling medical professionals to make more informed decisions. Using data captured from IoT-enabled devices, AI-driven data analysis can enable the tracking of patient health status over time, evaluate for signs of health problems, and detect early signs of health changes.
+The integration of AI and IoT has the potential to improve healthcare accessibility, personalised treatment and early disease detection. However, challenges related to patient privacy, cybersecurity, algorithmic reliability and clinical validation must be addressed.
 
-Healthcare systems can become smarter with the help of integration of AI and IoT technologies. Smart health can be used in many ways, including providing patients with more effective monitoring at home, bringing personalised care, and helping to make better decisions at the point of care. However, for these technologies to be beneficial in clinical environments, they must be implemented with careful consideration of patient privacy and cybersecurity concerns, along with appropriate data and algorithm considerations.
+## 2. Purpose and Aims
 
-This study investigates the smart healthcare field, the usage of these technologies and the impact that Artificial Intelligence can have on improving disease diagnosis accuracy, in comparison with the conventional methods of diagnosis.
+The purpose of this literature review is to investigate the role of AI and IoT in smart healthcare systems and evaluate their potential to improve disease diagnosis accuracy and reduce diagnosis time compared with conventional healthcare methods.
 
-## 2. Purpose and Aims of the Literature Review
+### Research Objectives
 
-This literature review looks at AI in IoT applications in smart healthcare. The IoT consists of internet-connected devices and the data collected from them. When IoT devices are connected and combined with AI, these technologies help to support healthcare professionals by analysing patients’ medical information, clinical decision-making and monitoring.
-
-The review examines AI–IoT integration, wearable data collection, machine learning applications, clinical decision support, and limitations involving diagnostic accuracy, diagnosis time, privacy and security.
-
-
+- Investigate the applications of IoT in smart healthcare.
+- Examine AI techniques used in disease prediction and detection.
+- Evaluate the potential of AI to improve diagnostic accuracy.
+- Investigate the role of AI in reducing diagnostic delays.
+- Identify the benefits, limitations and research gaps associated with AI-enabled healthcare.
 
 ## 3. Literature Review Process
 
-A systematic literature review was performed to discover related academic research in the field of integrating Artificial Intelligence (AI) and the Internet of Things (IoT) with smart healthcare systems. Articles from research were gathered from the academic databases like Google Scholar, IEEE Xplore, ScienceDirect, PubMed and SpringerLink. The search terms used were: “AI in smart healthcare,” “IoT in healthcare,” “disease diagnosis accuracy,” “diagnosis time” and “remote patient monitoring.”
+The literature review was conducted using academic research articles related to AI, IoT and smart healthcare systems.
 
-Peer-reviewed studies published between 2021 and 2026 and directly relevant to the research question were selected. Publications that were duplicate, non-academic or unrelated to the study were eliminated. The nine core research papers were chosen; these consisted of systematic reviews, surveys, experimental studies and clinical validation studies. Research objectives, methodology, key findings, strengths and limitations were used to evaluate each paper. Based on the selected studies, a concept matrix and literature map were generated to compare the selected studies, research gaps, and future research opportunities were identified and developed..
+### Academic Databases
+
+- Google Scholar
+- IEEE Xplore
+- ScienceDirect
+- PubMed
+- SpringerLink
+
+### Search Keywords
+
+- Artificial Intelligence in smart healthcare
+- Internet of Things in healthcare
+- Disease diagnosis accuracy
+- Diagnosis time
+- Remote patient monitoring
+- Machine learning in healthcare
+- AI and IoT integration
+
+### Inclusion Criteria
+
+- Peer-reviewed research papers.
+- Core studies published between 2021 and 2026.
+- Studies directly related to AI and IoT in healthcare.
+- Studies discussing diagnostic performance, monitoring or healthcare applications.
+
+### Exclusion Criteria
+
+- Duplicate research articles.
+- Non-academic publications.
+- Studies unrelated to the research question.
+- Studies outside the selected publication period for the core review.
+
+Nine core research papers were selected and analysed according to their research objectives, methodologies, findings, strengths and limitations. Additional supporting references were used to provide theoretical and clinical context.
 
 ## 4. Literature Review Findings
 
 ### 4.1 IoT in Smart Healthcare Systems
 
-Physiological data like blood pressure, temperature, heart rate and physical activity are gathered by connected medical devices. Aversano et al. \[1\] describe how AI can analyze wearable sensor data to help with monitoring and prediction, and address reliability of algorithms and patient privacy. Guo et al. \[2\] created a convolutional neural network (CNN) based cloud-IoT system for health state classification of healthy, sub-healthy and ill. This system was not disease specific and had an average classification accuracy of 77.61% over 6 volunteers.
+IoT plays an important role in smart healthcare by enabling continuous collection of patient health information through connected medical devices.
 
-Alshamrani \[3\] illustrates how remote monitoring can help achieve access to healthcare by enabling healthcare providers to monitor patients in-between appointments. Security, scalability and interoperability were listed as challenges to wider implementation by the survey. These studies together indicate the role IoT plays as the infrastructure for data collection in intelligent healthcare, and AI as the platform to turn measures into information. But, there is no clinical diagnosis that can be established by continuous monitoring alone.
+Aversano et al. (2024) examined AI approaches for wearable healthcare devices, highlighting their potential for health monitoring and prediction.
 
-![Cloud-IoT healthcare architecture](HealthcareArchitecture.jpeg)
+Guo et al. (2021) developed a cloud-IoT healthcare system using convolutional neural networks. The system achieved an average health classification accuracy of 77.61% among six volunteers.
 
+Alshamrani (2022) identified the potential of remote patient monitoring to improve healthcare accessibility and personalised care. However, security, scalability and interoperability remain significant challenges.
 
+These studies demonstrate that IoT provides the infrastructure for collecting patient data, while AI supports the analysis and interpretation of that information.
 
-Figure 1. Cloud-IoT and deep learning health monitoring architecture. Source: Guo et al. \[2\].
+![Cloud-IoT Healthcare Architecture](HealthcareArchitecture.jpeg)
+
+*Figure 1: Cloud-IoT and deep learning healthcare monitoring architecture. Source: Guo et al. (2021).*
 
 ### 4.2 Artificial Intelligence in Smart Healthcare
 
-Artificial Intelligence is the fundamental analysis engine of current smart healthcare ecosystems, turning massive streams of physiological and clinical information into actionable clinical knowledge \[4\], \[5\]. While traditional medicine makes use of periodic episodic assessments at the point of care, AI-powered tools consume and analyze heterogeneous information flows from wearables, EHRs, and bedside medical monitoring devices \[4\], \[6\]. Various supervised ML methods, such as SVM, Random Forest, and Gradient Boosting, are extensively used to classify structured clinical variables to stratify patients' risks and perform fall detection and physiological abnormalities screening \[7\], \[8\], \[9\]. At the same time, DL methods, including CNN and LSTM networks, learn multi-scale spatial and temporal features from time-series waves, such as ECGs, PPG, and medical imaging \[10\], \[11\]. By transitioning healthcare practice from reactive care to proactive personalized medicine, AI improves clinical decision support systems, optimizes the use of healthcare resources in hospitals and brings continuous specialist-level monitoring to outpatient and home settings \[5\], \[6\], \[9\], Topol \[12\] also describes AI as a tool for supporting clinicians and improving workflows rather than replacing clinical judgement.
+Artificial Intelligence supports smart healthcare by analysing large volumes of physiological and clinical data.
+
+Machine learning techniques, including Support Vector Machines, Random Forest and Gradient Boosting, can support patient risk classification and abnormality detection.
+
+Deep learning techniques, including Convolutional Neural Networks (CNN), Long Short-Term Memory (LSTM) and Transformer-based models, can analyse complex medical information.
+
+Baker and Xiang (2023) discussed the integration of AI and IoT in healthcare systems and identified opportunities for intelligent clinical decision support.
+
+Otapo et al. (2025) examined machine learning and deep learning techniques for disease prediction using the Internet of Medical Things (IoMT).
+
+These technologies support the transition from reactive healthcare towards predictive and personalised healthcare.
 
 ### 4.3 AI in Improving Disease Diagnosis Accuracy
 
-Increased diagnostic accuracy is among the major clinical benefits of AI in smart healthcare \[4\], \[10\]. Physiological data collected continuously in ambulatory settings often include latent non-linear biomarkers, which can be hard to identify via manual inspection or static clinical thresholds \[10\], \[7\]. The problem is solved with deep neural network training on noisy input signal streams in order to learn hierarchical representations of features \[10\], \[11\]. As an example, Poh et al. \[10\] successfully tested a deep learning algorithm for continuous AF diagnosis using wrist-worn wearable device in ambulatory patients with sensitivity, specificity, and AF burden quantification matching that of gold standard patch monitors. Likewise, Damera et al. \[5\] showed significantly superior results of ML and DL models used for cloud analysis of multi-parameter IoMT telemetry compared to rule-based baseline algorithms in early anomaly detection. Feature selection and outlier filtering neural network hybrid optimizations also diminish the problem of motion artifacts and decrease the number of false-positive alerts \[4\], \[7\]. In applications involving chronic cardiorespiratory and metabolic diseases, AI-powered pattern recognition increases diagnostic sensitivity at early stage and enhances reliability of clinical decision-making \[5\], \[8\], \[11\]. A systematic review by Liu et al. \[13\] compared deep learning with healthcare professionals in medical imaging; its findings provide context but cannot be directly generalised to wearable IoT systems..
+AI-enabled healthcare systems demonstrate promising performance in identifying physiological abnormalities and supporting disease detection.
+
+Damera et al. (2025) reported 98.62% model accuracy using a Transformer-based deep learning approach evaluated on 299 patient records.
+
+Naik et al. (2026) reported 96.3% accuracy using an AI-enabled healthcare framework.
+
+Guo et al. (2021) achieved 77.61% accuracy in general health status classification.
+
+Poh et al. (2023) reported 96.1% sensitivity and 98.1% specificity at the measurement-interval level for wearable atrial fibrillation detection.
+
+Although these findings demonstrate promising performance, differences in datasets, algorithms and prediction tasks make direct comparisons difficult. Further clinical validation is required to determine whether AI consistently improves diagnostic accuracy compared with conventional healthcare methods.
 
 ### 4.4 AI in Reducing Diagnosis Time
 
-In addition to enhancing classification accuracy, AI may shorten the time needed between the onset of physiological anomalies and their clinical treatment \[4\], \[5\]. In conventional diagnostic workflows, there is often a problem associated with late patient presentation, overcrowding in the emergency room, and subsequent delays at the laboratory or specialist referral stages \[6\], \[11\]. AI-driven inference engines can alleviate these problems as they allow the continuous screening of physiological signals and risk classification once the patient's physiological data becomes available \[4\], \[10\]. An optimized AI diagnostic solution tailored specifically to telemedicine has been proposed by Naik et al. \[4\] that allows signal preprocessing and disease diagnosis almost in real-time by remote physicians. Simultaneously, Damera et al. \[5\] found out that the integration of cloud-based analytics and continuous ingestion of IoMT data may support faster alerts for remote patients. Moreover, running lightweight or quantized neural networks on edge gateways ensures immediate local inference on physiological data in milliseconds \[10\], \[11\], \[14\]. Therefore, AI-powered clinical triage prioritizes cases that require immediate attention, may reduce diagnostic delays, and facilitates the clinical treatment of patients \[4\], \[5\], \[9\].
+Conventional diagnostic processes may involve delays associated with appointments, medical examinations, laboratory testing and specialist referrals.
+
+AI-enabled healthcare systems support continuous monitoring and automated analysis of patient information, which may facilitate earlier identification of health abnormalities.
+
+Naik et al. (2026) reported approximately 28% lower computational processing latency in an AI-enabled healthcare framework.
+
+Damera et al. (2025) highlighted the potential of cloud-based healthcare analytics to support faster processing and patient monitoring.
+
+Edge computing also supports timely local analysis of physiological data without requiring all information to be transferred to central cloud systems.
+
+However, faster computational processing does not necessarily establish shorter clinical diagnosis time. Further research should evaluate the complete diagnostic process under real-world clinical conditions.
 
 ### 4.5 Integration of AI and IoT in Smart Healthcare
 
-Combination of AI and IoT, referred to as the Artificial Intelligence of Medical Things (AIoMT), represents a closed-loop framework that interlinks physical sensing with fast networking and intelligent clinical analytics \[4\], \[5\], \[14\]. In this hierarchical process chain, wearable and implanted biosensor-based IoT devices continually capture patients’ vital signals (heart rate, SpO2, blood pressure, ECG/PPG waves) and relay the information using efficient wireless protocols and 5G/6G gateways \[4\], \[6\], \[11\]. Edge computing nodes carry out preliminary noise removal, data reduction, and timely local inference tasks, whereas the cloud carries out high computation model learning, long-term EHR integration, and population-scale analysis \[5\], \[14\], \[2\]. The complementary integration of both systems solves the shortcomings of each approach individually: IoT provides pervasive monitoring of the patient’s state, while AI converts the huge and heterogeneous flows of sensor data into meaningful medical insights \[4\], \[5\], \[8\].
+The integration of AI and IoT combines continuous data collection with intelligent data analysis.
+
+IoT-enabled devices collect physiological information, including heart rate, blood pressure, oxygen saturation and physical activity. The collected information can be transmitted to edge or cloud computing systems for analysis.
+
+AI algorithms analyse the collected data to identify abnormalities, support disease prediction and provide information for clinical decision-making.
+
+The integration of these technologies offers several potential benefits:
+
+- Continuous patient monitoring.
+- Early identification of health abnormalities.
+- Remote healthcare accessibility.
+- Faster healthcare data processing.
+- Personalised healthcare.
+- Improved clinical decision support.
+
+However, successful implementation requires reliable communication networks, secure data management and effective integration with existing healthcare systems.
 
 ### 4.6 Concept Matrix
 
-Table 1 compares the nine core studies by method, application, evidence and limitations. The findings are not directly comparable because the studies evaluate different tasks.
+| Author and Year | AI Technique | Application | Key Findings | Limitations |
+|---|---|---|---|---|
+| Baker and Xiang (2023) | AIoT and machine learning | Smart healthcare architecture | AI and IoT integration opportunities | Privacy and reliability |
+| Otapo et al. (2025) | Machine learning, deep learning and federated learning | IoMT disease prediction | Early disease prediction and detection | Limited validation |
+| Singar et al. (2026) | Machine learning and deep learning | Remote patient monitoring | Reviewed 101 research studies | Lack of standardised evaluation |
+| Naik et al. (2026) | CNN-GRU, federated learning and explainable AI | Real-time monitoring and telemedicine | 96.3% accuracy and 28% lower processing latency | Limited clinical testing |
+| Damera et al. (2025) | Transformer-based deep learning | Cloud-based IoMT monitoring | 98.62% model accuracy | Dataset of 299 patient records |
+| Aversano et al. (2024) | Machine learning and deep learning | Wearable healthcare devices | Health monitoring and prediction | Privacy and algorithm reliability |
+| Guo et al. (2021) | Convolutional Neural Network | Cloud-IoT healthcare monitoring | 77.61% health classification accuracy | Only six volunteers |
+| Alshamrani (2022) | Machine learning and AI | Remote healthcare monitoring | Potential accessibility and personalised care benefits | Scalability, security and interoperability |
+| Poh et al. (2023) | Deep learning | Wearable atrial fibrillation detection | 96.1% sensitivity and 98.1% specificity at interval level | Lower patient-level specificity |
 
-| Authors and years | AI techniques | Application | Evidence | Limitation |
-| --- | --- | --- | --- | --- |
-| Baker and Wei (2023) | AIoT and machine learning | Smart healthcare architecture | AI and IoT integration opportunities | Privacy and reliability |
-| Otapo et al. (2025) | Machine learning, deep learning and federated learning | IoMT-based disease prediction | Early disease prediction and detection | Small sample |
-| Singar et al. (2026) | Machine learning and deep learning | Remote patient monitoring | 101 research studies reviewed | Lack of standardised evaluation |
-| Naik et al. (2026) | CNN-GRU, federated learning and explainable AI | Real-time monitoring and telemedicine | 96.3% accuracy and 28% lower processing latency | Limited real-world clinical testing |
-| Damera et al. (2025) | Transformer-based deep learning | Cloud-based IoMT patient monitoring | 98.62% model accuracy | Limited dataset of 299 patient records |
-| Aversano et al. (2024) | Machine learning and deep learning | Smart wearable healthcare devices | Supports health monitoring and prediction | Patient privacy and algorithm reliability |
-| Guo et al. (2021) | Convolution neural network | Cloud-IoT health monitoring | 77.61% health classification accuracy | Small sample of six volunteers |
-| Alshamrani (2022) | Machine learning and AI | Remote healthcare monitoring | Improved healthcare accessibility and personalised care potential | Scalability, security and interoperability |
-| Poh et al. (2023) | Deep learning |  | Deep learning |
-|  | Deep learning |</td>
-<td>Wearable atrial fibrillation detection</td>
-<td>96.1% sensitivity; 98.1% specificity (interval)</td>
-<td>Lower patient-level specificity</td>
-</tr>
-</tbody>
-</table>
+The concept matrix compares the nine core research papers according to their AI techniques, applications, findings and limitations. The reported performance measurements are not directly comparable because the studies evaluate different tasks.
 
 ### 4.7 Literature Map
 
-The nine studies are grouped into four related themes, showing how sensing, intelligent analysis and infrastructure contribute to clinical decision support.
+![Literature Map](LiteratureMap.png)
 
-![Literature map](LiteratureMap.png)
+*Figure 2: Literature map of AI and IoT applications in smart healthcare systems.*
 
+The literature map categorises the nine core research papers into four interconnected themes.
 
+#### Theme 1: AI and IoT Architecture
 
-> Figure 2: Literature map
+- Baker and Xiang (2023)
+- Alshamrani (2022)
+- Guo et al. (2021)
+
+#### Theme 2: Diagnostic Performance
+
+- Damera et al. (2025)
+- Poh et al. (2023)
+- Otapo et al. (2025)
+- Naik et al. (2026)
+- Guo et al. (2021)
+
+#### Theme 3: Real-Time Monitoring and Processing Efficiency
+
+- Naik et al. (2026)
+- Singar et al. (2026)
+- Alshamrani (2022)
+- Aversano et al. (2024)
+- Poh et al. (2023)
+
+#### Theme 4: Security, Privacy and Ethical Considerations
+
+- Aversano et al. (2024)
+- Otapo et al. (2025)
+- Naik et al. (2026)
+- Baker and Xiang (2023)
+
+#### Synthesis of Key Findings
+
+- AI demonstrates promising diagnostic performance.
+- IoT supports continuous patient monitoring.
+- AI supports faster healthcare data processing.
+- Remote monitoring may improve healthcare accessibility.
+- Clinical validation, privacy and interoperability remain significant challenges.
 
 ### 4.8 Critical Analysis: Strengths and Weaknesses
 
-The literature reviewed confirms that the combination of Artificial Intelligence (AI) and the Internet of Things (IoT) can greatly enhance healthcare monitoring, health evaluation and clinical decision-making. In order to achieve a high classification accuracy of 77.61% for health status, Guo et al. \[2\] proposed a wearable sensor-based smart healthcare system, which integrated the cloud computing and deep learning approaches. In a similar way, Damera et al. \[5\] reported an accuracy of 98.62% with a Transformer-based model. By leveraging AI, Naik et al. \[4\] reported an accuracy of 96.3% while also cutting down the processing time by about 28%, which shows the capability of AI to aid in quicker data analysis for healthcare systems. Moreover, Poh et al. \[10\] also supported their argument with clinical evidence, and they found that the measurement-interval level achieved 96.1% sensitivity and 98.1% specificity for wearable cardiac monitoring. Continuous monitoring and the enhancement of health services are also identified as potential advantages of the reviews done by Singar et al. \[15\] and Alshamrani \[3\].
+The reviewed literature demonstrates that AI and IoT offer significant potential to improve healthcare monitoring, disease detection and clinical decision-making.
 
-While these are some of its advantages, a number of disadvantages exist. Due to limited sample size of the volunteers used in the study and a small number of patient records (299) used by Damera et al. \[5\] to create their dataset, the results of their study may not be easily generalisable. Furthermore, direct comparison of performance is challenging due to variations in datasets and algorithms and prediction tasks. Naik et al. \[4\] showed that the data processing was faster, but this doesn't necessarily mean that the clinical diagnosis time was shorter. Similarly, when individual patients were used to evaluate specificity, Poh et al. \[10\] reported much lower specificity. Aversano et al. \[1\] and Otapo et al. \[16\] found other issues on data security, interoperability and practical implementation, while Baker and Wei \[14\] found other issues on data security and practical implementation. In general, the literature shows encouraging technological advances that require increased clinical evidence if they are put into practice in healthcare. Kelly et al. \[17\] emphasis that clinical impact requires validation and integration into actual healthcare workflows.
+Guo et al. (2021) reported 77.61% health classification accuracy, while Damera et al. (2025) achieved 98.62% model accuracy. Naik et al. (2026) reported 96.3% accuracy and approximately 28% lower processing latency. Poh et al. (2023) provided clinical evidence through wearable cardiac monitoring.
+
+Despite these promising findings, several limitations remain. Guo et al. evaluated only six volunteers, while Damera et al. used a dataset containing 299 patient records. These limited datasets may restrict the generalisability of the findings.
+
+Furthermore, differences in algorithms, datasets and prediction tasks make direct comparisons difficult. Faster computational processing does not necessarily translate into shorter clinical diagnosis time.
+
+The literature demonstrates promising technological developments, but stronger clinical evidence is required before AI-enabled healthcare systems can be widely implemented.
 
 ### 4.9 Emerging Trends, Patterns and Research Implications
 
-The transition from traditional healthcare to predictive, personalised and remotely accessible healthcare services is one of the major trends identified in the literature. Alshamrani \[3\] and Singar et al. \[15\] emphasize the increasing significance of wearable devices and remote patient monitoring, enabling health care workers to monitor patients in non-hospital settings. Other recent developments involve the use of sophisticated deep learning models like convolutional neural networks (CNN) and Transformer-based models for detecting health irregularities \[2\], \[5\], \[10\]. Other key advancements in smart healthcare are edge computing, federated learning, and explainable AI. Naik et al. \[4\] show how these technologies can be applied in terms of faster data processing, protection of privacy and transparency of models. The importance of privacy-preserving learning techniques in disease prediction is also mentioned by Otapo et al. \[16\]. These advances have potential to enhance access to healthcare, timely medical intervention and avoid unindicated or unnecessary hospital visits. However, their use in practice will need to be studied in clinical trials. Rieke et al. \[18\] describe federated learning as a way to collaborate across institutions without pooling raw patient data. However, explainability alone does not establish clinical reliability, as Ghassemi et al. \[19\] argue.
+One major trend identified in the literature is the transition from traditional healthcare towards predictive, personalised and remotely accessible healthcare services.
+
+Wearable devices and remote monitoring systems allow healthcare professionals to observe patient health outside hospital environments.
+
+Advanced AI techniques, including CNN, Transformer-based models, federated learning and explainable AI, are becoming increasingly important in smart healthcare.
+
+Edge computing supports faster local data processing, while federated learning provides opportunities for collaborative model training without centralising raw patient data.
+
+These developments may improve healthcare accessibility, support earlier medical intervention and reduce unnecessary hospital visits. However, their practical benefits require further clinical investigation.
 
 ### 4.10 Challenges, Limitations and Ethical Considerations
 
-While AI and IoT have tremendous potential to benefit healthcare, there are some technical and ethical considerations to consider when implementing these solutions. Patient data privacy is one of the main concerns, since connected medical devices are constantly gathering and transmitting health related data. Aversano et al. \[1\] and Baker and Wei \[12\] present some security and privacy issues that could influence the reliability of smart healthcare systems. Technical issues involve data quality, dependency on the network, interoperability and scalability of devices \[15\], \[3\]. Moreover, small and non-representative datasets can lead to algorithmic bias and yield inaccurate predictions for other populations of patients. Poh et al. \[10\] showed that the differences in detection performance among the participant groups highlight the need for diverse clinical evaluation. Ethical issues include informed consent by patients, transparency and accountability for wrongful AI-driven suggestions. While federated learning and explainable AI present opportunities \[4\] \[16\] health professionals should continue to exercise reasonable control over the safety of patients and responsible decision making. Obermeyer et al. \[20\] demonstrate that inappropriate prediction targets can introduce inequities even when an algorithm appears accurate.
+Although AI and IoT provide considerable opportunities for healthcare improvement, their implementation introduces several technical and ethical challenges.
+
+#### Technical Challenges
+
+- Limited clinical validation.
+- Small and insufficiently diverse datasets.
+- Interoperability between healthcare devices.
+- Network dependency.
+- Scalability and data quality issues.
+- Algorithmic reliability.
+
+#### Security and Privacy Challenges
+
+- Protection of sensitive patient information.
+- Cybersecurity threats.
+- Secure transmission and storage of healthcare data.
+- Unauthorised access to patient records.
+
+#### Ethical Considerations
+
+- Algorithmic bias and fairness.
+- Patient consent.
+- Transparency of AI-generated predictions.
+- Accountability for incorrect clinical recommendations.
+- Patient safety and clinical oversight.
+
+Healthcare professionals should continue to supervise AI-assisted clinical decisions to ensure patient safety and responsible healthcare delivery.
 
 ### 4.11 Research Gaps and Future Research
 
-The analysed literature points out that there are several research gaps that need to be filled before the implementation of AI-based smart healthcare systems becomes widespread. One of the major gaps is the lack of clinical testing of the proposed AI models. Smaller datasets and less diversity are used in the studies by Guo et al. \[2\] and Damera et al. \[5\] and larger and more diverse datasets are needed. It is recommended to explore AI models in different hospitals and patient groups in the future. Standardisation of performance evaluation and interoperability of healthcare technologies is another key critical gap \[15\], \[12\]. A set of common evaluation frameworks and establishing communication standards for researchers should be developed to enhance compatibility and reliability of systems. In addition, future research should explore the possibility of meaningful reduction in clinical diagnosis time with faster computational process \[4\]. Greater focus is also needed on privacy preserving AI, algorithmic fairness, explainability and long-term patient monitoring \[1\], \[16\], \[10\]. These enhancements may help in the implementation of safer and more effective healthcare.
+Despite promising developments in AI-enabled smart healthcare, several research gaps remain.
 
-## 5. Conclusions
+A major limitation is the lack of direct clinical comparisons between AI-enabled and conventional diagnostic methods. Differences in datasets, algorithms and evaluation metrics restrict reliable comparisons.
 
-The literature review shows that the combination of AI and IoT can significantly impact the healthcare industry, enabling real-time monitoring, early disease detection, and intelligent clinical decisions. The reviewed studies demonstrate the potential of machine learning and deep learning algorithms to improve health classification and early detection of abnormality. However, increased data processing doesn't imply reduced clinical diagnosis time. Patient privacy and data security, algorithmic bias, interoperability and limited clinical validation are all challenges. Further research needs to focus on larger datasets, clinical testing in real-world settings, and the development of robust, transparent AI systems to guarantee that smart healthcare systems are dependable, accessible and advantageous for both patients and healthcare professionals.
+Furthermore, reduced computational latency does not necessarily establish shorter clinical diagnosis time. Future research should evaluate complete diagnostic workflows under comparable clinical conditions.
+
+Limited dataset sizes and insufficient population diversity also restrict the generalisability of existing findings. Larger, multicentre clinical studies are therefore required.
+
+Standardised evaluation frameworks incorporating diagnostic accuracy, sensitivity, specificity and diagnosis time should be developed.
+
+Further investigation is also needed into false-positive predictions, long-term clinical outcomes, interoperability, data privacy, algorithmic fairness and explainability.
+
+Addressing these research gaps could support the development of safer, more reliable and clinically effective AI-enabled healthcare systems.
+
+## 5. Conclusion
+
+This literature review demonstrates that integrating Artificial Intelligence (AI) and the Internet of Things (IoT) into smart healthcare systems offers significant potential to improve diagnostic performance, early disease detection, continuous patient monitoring and healthcare accessibility.
+
+The reviewed studies report promising model performance, including 98.62% accuracy in one evaluated model and a 28% reduction in computational processing latency in another. Compared with conventional healthcare methods, AI-enabled systems support continuous data collection, automated analysis and timely clinical decision-making.
+
+However, limited clinical validation, small datasets, algorithmic bias, patient data privacy, cybersecurity and interoperability remain significant challenges. Furthermore, faster computational processing does not necessarily translate into shorter clinical diagnosis time, and insufficient comparative evidence prevents definitive conclusions regarding AI's superiority over conventional diagnostic methods.
+
+Future research should prioritise larger and more diverse datasets, standardised performance evaluation and direct clinical comparisons. Overall, AI-enabled smart healthcare demonstrates considerable potential to complement clinical expertise and improve healthcare delivery, although its clinical effectiveness requires further validation.
 
 ## References
 
-\[1\] L. Aversano, M. Iammarino, I. Mancino, and D. Montano, "A systematic review on artificial intelligence approaches for smart health devices," PeerJ Computer Science, vol. 10, Art. no. e2232, 2024, doi: 10.7717/peerj-cs.2232.
+[1] L. Aversano, M. Iammarino, I. Mancino, and D. Montano, "A systematic review on artificial intelligence approaches for smart health devices," PeerJ Computer Science, vol. 10, Art. no. e2232, 2024. https://doi.org/10.7717/peerj-cs.2232
 
-\[2\] B. Guo, Y. Ma, J. Yang, and Z. Wang, "Smart healthcare system based on cloud-Internet of Things and deep learning," Journal of Healthcare Engineering, vol. 2021, Art. no. 4109102, 2021, doi: 10.1155/2021/4109102.
+[2] B. Guo, Y. Ma, J. Yang, and Z. Wang, "Smart healthcare system based on cloud-Internet of Things and deep learning," Journal of Healthcare Engineering, vol. 2021, Art. no. 4109102, 2021. https://doi.org/10.1155/2021/4109102
 
-\[3\] M. Alshamrani, "IoT and artificial intelligence implementations for remote healthcare monitoring systems: A survey," Journal of King Saud University – Computer and Information Sciences, vol. 34, no. 8, pp. 4687–4701, Sep. 2022, doi: 10.1016/j.jksuci.2021.06.005.
+[3] M. Alshamrani, "IoT and artificial intelligence implementations for remote healthcare monitoring systems: A survey," Journal of King Saud University – Computer and Information Sciences, vol. 34, no. 8, pp. 4687–4701, 2022. https://doi.org/10.1016/j.jksuci.2021.06.005
 
-\[4\] N. Naik, N. Kassetty, S. Chippagiri, P. Randhawa, B. M. Z. Hameed, and V. Patil, "Design and optimisation of an IoT-based artificial intelligence framework for real-time health monitoring and telemedicine diagnostics in smart healthcare systems," Discover Internet of Things, vol. 6, Art. no. 37, 2026, doi: 10.1007/s43926-026-00306-w.
+[4] N. Naik et al., "Design and optimisation of an IoT-based artificial intelligence framework for real-time health monitoring and telemedicine diagnostics in smart healthcare systems," Discover Internet of Things, vol. 6, Art. no. 37, 2026. https://doi.org/10.1007/s43926-026-00306-w
 
-\[5\] V. K. Damera, R. Cheripelli, N. Putta, G. Sirisha, and D. Kalavala, "Enhancing remote patient monitoring with AI-driven IoMT and cloud computing technologies," Scientific Reports, vol. 15, Art. no. 24088, 2025, doi: 10.1038/s41598-025-09727-z.
+[5] V. K. Damera et al., "Enhancing remote patient monitoring with AI-driven IoMT and cloud computing technologies," Scientific Reports, vol. 15, Art. no. 24088, 2025. https://doi.org/10.1038/s41598-025-09727-z
 
-\[6\] A. Goel and S. Neduncheliyan, "Health monitoring and diagnostic platform based on AI and IoMT sensors: An overview of methodologies and challenges," in Proc. 1st Int. Conf. Trends Eng. Syst. Technol. (ICTEST), 2024, pp. 1–5, doi: 10.1109/ICTEST60614.2024.10576159.
+[6] A. Goel and S. Neduncheliyan, "Health monitoring and diagnostic platform based on AI and IoMT sensors: An overview of methodologies and challenges," ICTEST, 2024. https://doi.org/10.1109/ICTEST60614.2024.10576159
 
-\[7\] P. P. Swami, "An AI–IoT integrated framework for disease diagnosis in smart healthcare systems," Scientific Culture, vol. 12, no. 4, pp. 9773–9780, 2026, doi: 10.5281/zenodo.12426956.
+[7] P. P. Swami, "An AI–IoT integrated framework for disease diagnosis in smart healthcare systems," Scientific Culture, vol. 12, no. 4, pp. 9773–9780, 2026.
 
-\[8\] M. F. Khan et al., "An IoMT-enabled smart healthcare model to monitor elderly people using machine learning technique," Computational Intelligence and Neuroscience, vol. 2021, Art. no. 2487759, 2021.
+[8] M. F. Khan et al., "An IoMT-enabled smart healthcare model to monitor elderly people using machine learning technique," Computational Intelligence and Neuroscience, 2021.
 
-\[9\] M. E. Karar, H. I. Shehata, and O. Reyad, "A survey of IoT-based fall detection for aiding elderly care: Sensors, methods, challenges and future trends," Applied Sciences, vol. 12, no. 7, Art. no. 3276, 2022.
+[9] M. E. Karar, H. I. Shehata, and O. Reyad, "A survey of IoT-based fall detection for aiding elderly care: Sensors, methods, challenges and future trends," Applied Sciences, vol. 12, no. 7, 2022.
 
-\[10\] M.-Z. Poh et al., "Validation of a deep learning algorithm for continuous, real-time detection of atrial fibrillation using a wrist-worn device in an ambulatory environment," Journal of the American Heart Association, vol. 12, no. 19, Art. no. e030543, Oct. 2023, doi: 10.1161/JAHA.123.030543.
+[10] M.-Z. Poh et al., "Validation of a deep learning algorithm for continuous, real-time detection of atrial fibrillation using a wrist-worn device in an ambulatory environment," Journal of the American Heart Association, 2023. https://doi.org/10.1161/JAHA.123.030543
 
-\[11\] Q. U. A. R. Asif, "AI-driven smart healthcare: A comprehensive survey of data collection, IoT-enabled sensing, 5G/6G communications and deep learning for early diagnosis," International Journal of Computer Applications, vol. 187, no. 39, Sep. 2025.
+[11] Q. U. A. R. Asif, "AI-driven smart healthcare: A comprehensive survey of data collection, IoT-enabled sensing, 5G/6G communications and deep learning for early diagnosis," International Journal of Computer Applications, 2025.
 
-\[12\] E. J. Topol, “High-performance medicine: the convergence of human and artificial intelligence,” Nature Medicine, vol. 25, pp. 44–56, 2019, doi: 10.1038/s41591-018-0300-7.
+[12] E. J. Topol, "High-performance medicine: The convergence of human and artificial intelligence," Nature Medicine, 2019. https://doi.org/10.1038/s41591-018-0300-7
 
-\[13\] X. Liu et al., “A comparison of deep learning performance against health-care professionals in detecting diseases from medical imaging: a systematic review and meta-analysis,” The Lancet Digital Health, vol. 1, no. 6, pp. e271–e297, 2019, doi: 10.1016/S2589-7500(19)30123-2.
+[13] X. Liu et al., "A comparison of deep learning performance against health-care professionals in detecting diseases from medical imaging: A systematic review and meta-analysis," The Lancet Digital Health, 2019. https://doi.org/10.1016/S2589-7500(19)30123-2
 
-\[14\] S. Baker and W. Xiang, "Artificial intelligence of things for smarter healthcare: A survey of advancements, challenges, and opportunities," IEEE Communications Surveys & Tutorials, vol. 25, no. 2, pp. 1261–1293, 2nd Quart., 2023, doi: 10.1109/COMST.2023.3256323.
+[14] S. Baker and W. Xiang, "Artificial intelligence of things for smarter healthcare: A survey of advancements, challenges, and opportunities," IEEE Communications Surveys & Tutorials, 2023. https://doi.org/10.1109/COMST.2023.3256323
 
-\[15\] S. Singar, R. S. Dhaka, and M. Sharma, "A review of machine learning and the Internet of Things for remote patient monitoring covering advances, challenges, and opportunities," Discover Computing, vol. 29, Art. no. 768, 2026, doi: 10.1007/s10791-026-10564-5.
+[15] S. Singar, R. S. Dhaka, and M. Sharma, "A review of machine learning and the Internet of Things for remote patient monitoring covering advances, challenges, and opportunities," Discover Computing, 2026. https://doi.org/10.1007/s10791-026-10564-5
 
-\[16\] A. T. Otapo, A. Othmani, G. Khodandelou, and Z. Ming, "Prediction and detection of terminal diseases using Internet of Medical Things: A review," Computers in Biology and Medicine, vol. 188, Art. no. 109835, 2025.
+[16] A. T. Otapo et al., "Prediction and detection of terminal diseases using Internet of Medical Things: A review," Computers in Biology and Medicine, 2025.
 
-\[17\] C. J. Kelly, A. Karthikesalingam, M. Suleyman, G. Corrado, and D. King, “Key challenges for delivering clinical impact with artificial intelligence,” BMC Medicine, vol. 17, Art. no. 195, 2019, doi: 10.1186/s12916-019-1426-2.
+[17] C. J. Kelly et al., "Key challenges for delivering clinical impact with artificial intelligence," BMC Medicine, 2019. https://doi.org/10.1186/s12916-019-1426-2
 
-\[18\] N. Rieke et al., “The future of digital health with federated learning,” npj Digital Medicine, vol. 3, Art. no. 119, 2020, doi: 10.1038/s41746-020-00323-1.
+[18] N. Rieke et al., "The future of digital health with federated learning," npj Digital Medicine, 2020. https://doi.org/10.1038/s41746-020-00323-1
 
-\[19\] M. Ghassemi, L. Oakden-Rayner, and A. L. Beam, “The false hope of current approaches to explainable artificial intelligence in health care,” The Lancet Digital Health, vol. 3, no. 11, pp. e745–e750, 2021, doi: 10.1016/S2589-7500(21)00208-9.
+[19] M. Ghassemi, L. Oakden-Rayner, and A. L. Beam, "The false hope of current approaches to explainable artificial intelligence in health care," The Lancet Digital Health, 2021.
 
-\[20\] Z. Obermeyer, B. Powers, C. Vogeli, and S. Mullainathan, “Dissecting racial bias in an algorithm used to manage the health of populations,” Science, vol. 366, no. 6464, pp. 447–453, 2019, doi: 10.1126/science.aax2342.
-
-## AI Use Acknowledgement
-
-AI assistance was used to consolidate the three member drafts, edit wording, organise the report, synthesise the abstract and standardise citations and tables. Group members should confirm and supplement this statement to reflect their actual use and retain the interaction records.
+[20] Z. Obermeyer et al., "Dissecting racial bias in an algorithm used to manage the health of populations," Science, 2019. https://doi.org/10.1126/science.aax2342
