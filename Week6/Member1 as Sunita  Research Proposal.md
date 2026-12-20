@@ -1,11 +1,11 @@
 
 **Member 1 Sunita S20250164 – Introduction and Research Background**
 
-Research Topic
+**Research Topic**
 
-IoT and Smart Healthcare: How Artificial Intelligence Can Be Used in Smart Healthcare Systems.
+**IoT and Smart Healthcare: How Artificial Intelligence Can Be Used in Smart Healthcare Systems.**
 
-1. Abstract
+**1. Abstract**
 
 The integration of Artificial Intelligence (AI) and the Internet of Things (IoT) has introduced significant opportunities for improving healthcare services. Conventional healthcare systems face challenges such as diagnostic delays, limited patient monitoring and healthcare resource constraints.
 
@@ -17,7 +17,7 @@ The expected outcomes include a better understanding of the benefits, limitation
 
 The findings are expected to contribute to the development of more reliable, accessible and efficient smart healthcare systems.
 
- 2. Introduction
+ **2. Introduction**
 
 Healthcare is an essential component of society that contributes to improving people's quality of life. However, conventional healthcare systems experience several challenges, including increasing patient demand, limited healthcare resources, diagnostic delays and difficulties in providing continuous patient monitoring.
 
@@ -31,7 +31,7 @@ Despite these technological developments, concerns regarding diagnostic reliabil
 
 Therefore, this research proposes to investigate how AI and IoT technologies can improve disease diagnosis accuracy and reduce diagnosis time compared with conventional healthcare methods.
 
-3. Research Background
+**3. Research Background**
 
 Conventional healthcare systems generally depend on physical consultations, medical examinations, laboratory testing and the professional judgement of healthcare practitioners.
 
