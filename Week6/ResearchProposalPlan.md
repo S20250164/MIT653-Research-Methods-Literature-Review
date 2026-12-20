@@ -75,22 +75,26 @@ Data Collection, Analysis and Ethics (Binita)
 - Combine individual contributions.
 - Review and proofread the final research proposal.
 
+
 ## 7. Research Proposal Schedule
 
 | Task ID | Task | Start Date | End Date | Responsibility | Status |
 |---|---|---|---|---|---|
-| T01 | Identify proposal sections and allocate responsibilities | 16 Dec 2026 | 18 Dec 2026 | All members | Planned |
-| T02 | Introduction and research background | 19 Dec 2026 | 23 Dec 2026 | Member 1 | Planned |
-| T03 | Research problem, question and objectives | 19 Dec 2026 | 23 Dec 2026 | Member 1 | Planned |
-| T04 | Refine literature review and research gaps | 19 Dec 2026 | 25 Dec 2026 | Member 2 | Planned |
-| T05 | Research design and methodology | 26 Dec 2026 | 30 Dec 2026 | Member 2 | Planned |
-| T06 | Data gathering techniques | 31 Dec 2026 | 3 Jan 2027 | Member 3 | Planned |
-| T07 | Data analysis methods | 31 Dec 2026 | 3 Jan 2027 | Member 3 | Planned |
-| T08 | Ethical considerations and limitations | 4 Jan 2027 | 8 Jan 2027 | Member 3 | Planned |
-| T09 | Expected outcomes and conclusion | 4 Jan 2027 | 8 Jan 2027 | Member 3 | Planned |
-| T10 | Combine report and prepare abstract | 9 Jan 2027 | 12 Jan 2027 | All members | Planned |
-| T11 | Verify references and citations | 13 Jan 2027 | 15 Jan 2027 | All members | Planned |
-| T12 | Final review and proofreading | 16 Jan 2027 | 17 Jan 2027 | All members | Planned |
+| T01 | Identify proposal sections and allocate responsibilities | 16 Dec 2026 | 20 Dec 2026 | All members | Completed |
+| T02 | Introduction and research background | 20 Dec 2026 | 27 Dec 2026 | Member 1 | Planned |
+| T03 | Research problem, question, aim and objectives | 28 Dec 2026 | 4 Jan 2027 | Member 1 | Planned |
+| T04 | Refine literature review and research gaps | 20 Dec 2026 | 27 Dec 2026 | Member 2 | Planned |
+| T05 | Research design and methodology | 28 Dec 2026 | 4 Jan 2027 | Member 2 | Planned |
+| T06 | Data gathering techniques | 20 Dec 2026 | 27 Dec 2026 | Member 3 | In Progress |
+| T07 | Data analysis methods | 28 Dec 2026 | 4 Jan 2027 | Member 3 | Planned |
+| T08 | Ethical considerations | 5 Jan 2027 | 9 Jan 2027 | Member 3 | Planned |
+| T09 | Research limitations | 10 Jan 2027 | 13 Jan 2027 | Member 3 | Planned |
+| T10 | Expected research outcomes | 14 Jan 2027 | 17 Jan 2027 | Member 3 | Planned |
+| T11 | Conclusion | 18 Jan 2027 | 20 Jan 2027 | Member 3 | Planned |
+| T12 | Combine individual contributions and prepare abstract | 21 Jan 2027 | 24 Jan 2027 | All members | Planned |
+| T13 | Verify references and citations | 25 Jan 2027 | 27 Jan 2027 | All members | Planned |
+| T14 | Final review and proofreading | 28 Jan 2027 | 30 Jan 2027 | All members | Planned |
+| T15 | Final corrections and submission | 31 Jan 2027 | 2 Feb 2027 | All members | Planned |
 
 ## 8. Group Collaboration Plan
 
