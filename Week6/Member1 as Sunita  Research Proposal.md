@@ -62,7 +62,7 @@ Although these findings demonstrate the potential of AI-enabled healthcare techn
 
 Further research is necessary to determine whether these technological improvements translate into greater diagnostic accuracy and shorter clinical diagnosis time in real-world healthcare environments.
 
-4. Research Problem
+**4. Research Problem**
 
 Conventional healthcare systems may experience diagnostic delays due to limited healthcare resources, appointment waiting times, laboratory procedures and the manual analysis of patient information.
 These challenges may affect early disease detection, timely medical intervention and overall healthcare efficiency.
@@ -83,7 +83,7 @@ The main research problem is the limited availability of reliable and comparable
 
 This proposed research will address the problem by examining existing academic evidence, evaluating reported performance indicators and identifying opportunities for future research.
 
- 5. Research Question
+ **5. Research Question**
 
 How does AI in a smart healthcare system decrease diagnosis time and improve the accuracy of disease diagnosis when compared to conventional healthcare methods?
 
@@ -170,7 +170,7 @@ The findings will depend on the availability, quality and comparability of exist
 10. Member 1 Task Schedule
 
 
-## Member 1 Task Schedule
+**## Member 1 Task Schedule**
 
 | Task ID | Task | Start Date | End Date | Responsibility | Status |
 |---|---|---|---|---|---|
@@ -182,7 +182,7 @@ The findings will depend on the availability, quality and comparability of exist
 | T15 | Final corrections and submission | 31 Jan 2027 | 2 Feb 2027 | All members | Planned |
 
 
-11. Preliminary References
+**11. Preliminary References**
 
 The following academic studies have been identified from the group's Week 5 literature review.
 
